@@ -1,8 +1,8 @@
 ---
 
 title: "What I'm Working On Right Now"
-summary: "Preparing for my PhD oral defence, beginning my postdoctoral research on RF and cognitive-device security, and advancing new work on FPGA and IoT security."
-date: 2026-06-21
+summary: "PhD defended, now a Research Fellow at NUS working on RF, wireless, and cognitive-device security, with continuing work on FPGA and IoT security."
+date: 2026-12-25
 
 # Featured image
 
@@ -40,17 +40,19 @@ content_meta:
   trending: false
 ---
 
-This is a snapshot of what my research life looks like right now: my PhD thesis has been submitted, I am preparing for my oral defence, and I have started a new chapter as a postdoctoral researcher at NUS.
+This is a snapshot of what my research life looks like right now: I have successfully defended my PhD thesis at the National University of Singapore, and I am continuing at NUS as a Research Fellow.
 
-I am now working with Prof. Massimo Alioto’s group on the security of **RF, wireless, and cognitive devices**, while continuing to develop research on **FPGA security, hardware faults, runtime validation, and IoT swarm attestation**.
+I work with Prof. Massimo Alioto’s group on the security of **RF, wireless, and cognitive devices**, while continuing to develop research on **FPGA security, hardware faults, runtime validation, and IoT swarm attestation**.
 
 {{< toc mobile_only=true is_open=true >}}
 
-## 1. Preparing for My PhD Oral Defence
+## 1. I Defended My PhD
 
-After several years of experiments, writing, revisions, and a great deal of LaTeX, I have now **submitted my PhD thesis**.
+After several years of experiments, writing, revisions, and a great deal of LaTeX, I have **successfully defended my PhD thesis** at NUS.
 
-The thesis brings together my work on:
+The thesis, ***Hardware-Assisted Security for FPGA-Enabled IoT and Cyber-Physical Systems***, asks how we can keep trusting connected devices after they have been deployed. Its approach is to learn what normal behaviour looks like, then detect faults and tampering in real time.
+
+It brings together my work on:
 
 * **FPGA and hardware security**
 * **hardware fuzzing and runtime anomaly detection**
@@ -58,20 +60,13 @@ The thesis brings together my work on:
 * **IoT swarm attestation**
 * **machine-learning-based security mechanisms**
 
-Submitting the thesis was a major milestone, but the PhD journey is not quite over yet. I am currently waiting for my **oral defence** and revisiting the central arguments, technical contributions, and broader implications of the work.
+Preparing for the defence was a useful opportunity to step back from the details and see the work as a complete research story: which problems it solves, why they matter in practical systems, and which new directions emerge from the results.
 
-This stage feels different from writing the thesis itself. Instead of trying to fit several years of research into one coherent document, I am now thinking about how to explain and defend the most important ideas clearly:
+I am grateful to the friends and colleagues who kept me going through the hard days.
 
-* What problems does the thesis solve?
-* Why do these problems matter in practical systems?
-* What assumptions and limitations should be made explicit?
-* What new research directions emerge from the results?
+## 2. My Research Fellowship at NUS
 
-It is a useful opportunity to step back from the details and see the work as a complete research story.
-
-## 2. Starting My Postdoctoral Research at NUS
-
-I have also started working as a **postdoctoral researcher at the National University of Singapore**, in Prof. Massimo Alioto’s group.
+I am now a **Research Fellow at the National University of Singapore**, in Prof. Massimo Alioto’s group.
 
 My current research is expanding into the security of:
 
@@ -97,7 +92,7 @@ I am still exploring this space, but I am excited about connecting my background
 
 ## 3. Recently Published Work
 
-Two projects that occupied a large part of my PhD have now been accapted and published.
+Two projects that occupied a large part of my PhD have now been published.
 
 ### ENVOT
 
@@ -115,7 +110,7 @@ Seeing ENVOT progress from an initial research idea, through experiments and rev
 
 ### Crashing Smarter, Catching Faster in IoT-Class FPGAs
 
-Our work on **crashing smarter and catching faster in IoT-class FPGAs** has been accepted for publication in the **IEEE Internet of Things Journal**.
+Our work on **crashing smarter and catching faster in IoT-class FPGAs** has been published in the **IEEE Internet of Things Journal** and is now available on IEEE Xplore.
 
 This research examines attacks and defensive monitoring mechanisms for resource-constrained FPGA-based IoT systems. It explores how carefully designed test inputs can expose security-relevant behaviour and how lightweight runtime mechanisms can detect the resulting anomalies.
 
@@ -129,15 +124,13 @@ The work connects several themes that have shaped my PhD:
 
 The publication is an important milestone, but it has also raised several new questions about how runtime security mechanisms can be made more explainable, scalable, and robust.
 
-## 4. Papers Currently Under Review
+## 4. Ongoing Work on FPGA Faults and IoT Swarms
 
-Alongside the published work, I am continuing to develop and submit research on FPGA fault validation and IoT swarm attestation.
+Alongside the published work, I am continuing to develop research on FPGA fault validation and IoT swarm attestation.
 
 ### You Can’t Hide the Fault
 
-***You Can’t Hide the Fault: Formal-Guided Runtime Validation of Software-Triggerable FPGA Fault Effects*** is currently under review at **NDSS**.
-
-This work studies software-triggerable fault effects in FPGA-based systems and explores how formal guidance can be combined with runtime validation to identify security-relevant behaviour.
+***You Can’t Hide the Fault: Formal-Guided Runtime Validation of Software-Triggerable FPGA Fault Effects*** studies software-triggerable fault effects in FPGA-based systems and explores how formal guidance can be combined with runtime validation to identify security-relevant behaviour.
 
 The central idea is to bridge the gap between formal reasoning and practical runtime observation. Formal analysis can identify potentially dangerous behaviours, while runtime validation can determine whether and how those behaviours manifest in a deployed system.
 
@@ -150,9 +143,7 @@ The work examines questions such as:
 
 ### RAM-Guard
 
-***RAM-Guard: Lightweight Anomaly-Based Attestation for IoT Swarms*** is currently under review at the **2026 IEEE Global Communications Conference**, in the **IoT and Sensor Networks** track.
-
-RAM-Guard explores lightweight anomaly-based attestation for resource-constrained devices operating as part of an IoT swarm.
+***RAM-Guard: Lightweight Anomaly-Based Attestation for IoT Swarms*** explores lightweight anomaly-based attestation for resource-constrained devices operating as part of an IoT swarm.
 
 The work focuses on balancing security with the operational limitations of embedded and IoT devices, including:
 
@@ -166,7 +157,7 @@ This project continues my interest in swarm-level security, particularly the cha
 
 ## 5. Continuing the FPGA Security Research
 
-Although my postdoctoral work is expanding into RF, wireless, and cognitive-device security, I am continuing to work on open problems in FPGA security.
+Although my current work is expanding into RF, wireless, and cognitive-device security, I am continuing to work on open problems in FPGA security.
 
 I remain particularly interested in:
 
@@ -191,7 +182,7 @@ These questions continue to shape both my current work and the research directio
 
 ## 6. Outside the Research: Reading and Thinking
 
-When I am not preparing for the oral defence, running experiments, or revising papers, I am usually reading about:
+When I am not running experiments or revising papers, I am usually reading about:
 
 * the **neuroscience of decision-making and communication**
 * how humans coordinate and develop shared understanding
@@ -209,7 +200,7 @@ Exploring these connections keeps me curious and encourages me to think about se
 
 This stage feels like both an ending and a beginning.
 
-My PhD thesis has been submitted, but the oral defence still lies ahead. Two major pieces of work have now been published, while new papers are under review. At the same time, my postdoctoral research is taking me into RF, wireless, and cognitive-device security.
+My PhD is defended, and two major pieces of work from it have now been published. At the same time, my role as a Research Fellow is taking me into RF, wireless, and cognitive-device security.
 
 I am looking forward to seeing how these research directions come together—and where they lead next.
 
